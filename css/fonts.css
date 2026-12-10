@@ -1,0 +1,22 @@
+/* Google 字型樣式定義 */
+.fonts-lxgw-wenkai-tc-regular {
+	font-family: "LXGW WenKai TC", cursive;
+	font-weight: 400;
+	font-style: normal;
+}
+
+.fonts-lxgw-wenkai-tc-bold {
+	font-family: "LXGW WenKai TC", cursive;
+	font-weight: 700;
+	font-style: normal;
+}
+
+/* 本地手寫字型定義 */
+@font-face {
+	font-family: 'JasonHandwriting4';
+	src: url('../fonts/JasonHandwriting4.woff') format('woff');
+}
+
+.fonts-jasonhandwriting4 {
+	font-family: 'JasonHandwriting4', cursive;
+}
